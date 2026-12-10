@@ -1,2 +1,3 @@
 "my frontend" 
 "My new edit" 
+"My new edit in the feature branch" 
