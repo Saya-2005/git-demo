@@ -3,3 +3,4 @@
 "My edit in the child" 
 "My edit in the main" 
 "My new edit in the main" 
+"My new edit in the feature branch" 
